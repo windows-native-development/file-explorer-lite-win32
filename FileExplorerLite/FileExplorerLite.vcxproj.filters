@@ -79,6 +79,9 @@
     <None Include="Application-Object-Creation-Decisions.md">
       <Filter>Docs\Engineering Decisions</Filter>
     </None>
+    <None Include="Application-Class-Responsibility.md">
+      <Filter>Docs\Engineering Decisions</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="FileExplorerLite.rc">

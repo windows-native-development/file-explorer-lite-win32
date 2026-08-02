@@ -148,6 +148,7 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Application-Class-Responsibility.md" />
     <None Include="Application-Object-Creation-Decisions.md" />
     <None Include="CALLBACKWndProc.md" />
     <None Include="CreateWindowEx.md" />
