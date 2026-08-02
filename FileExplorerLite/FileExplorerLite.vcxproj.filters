@@ -16,6 +16,18 @@
     <Filter Include="Docs">
       <UniqueIdentifier>{efea649a-6816-4741-8ed8-87284eb022af}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{ee72c814-ae49-4a41-92f5-c680284fb336}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ExplorerWindow">
+      <UniqueIdentifier>{8814172f-451e-458b-8f17-f58eafbdbdb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs\Win32 skeleton">
+      <UniqueIdentifier>{62aac16f-96d6-43e1-98fb-3ce9bd1bd79f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs\Engineering Decisions">
+      <UniqueIdentifier>{b3e50026-6818-41ec-996c-42dc66e62602}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">
@@ -24,18 +36,48 @@
     <ClInclude Include="resource.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Application.h">
+      <Filter>Application</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="WinMain.md">
-      <Filter>Docs</Filter>
-    </None>
     <None Include="CALLBACKWndProc.md">
-      <Filter>Docs</Filter>
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="CreateWindowEx.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="MessageLoop.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="RegisterClassEx.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="RelationshipBetweenMessageLoopAndWndProc.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="ShowWindow.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="UpdateWindow.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="WinMain.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="WNDCLASSEX.md">
+      <Filter>Docs\Win32 skeleton</Filter>
+    </None>
+    <None Include="Application-Object-Creation-Decisions.md">
+      <Filter>Docs\Engineering Decisions</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>

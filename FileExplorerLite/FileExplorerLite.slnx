@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="FileExplorerLite.vcxproj" />
+  <Project Path="FileExplorerLite.vcxproj" Id="c3c48d08-bb2e-4f74-95b7-fecdf7b4b797" />
 </Solution>
