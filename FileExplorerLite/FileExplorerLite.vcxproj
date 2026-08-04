@@ -142,16 +142,19 @@
     <ClInclude Include="Application.h" />
     <ClInclude Include="main.h" />
     <ClInclude Include="resource.h" />
+    <ClInclude Include="MainWindow.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Application.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="MainWindow.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Application-Class-Responsibility.md" />
     <None Include="Application-Object-Creation-Decisions.md" />
     <None Include="CALLBACKWndProc.md" />
     <None Include="CreateWindowEx.md" />
+    <None Include="Introducing-MainWindow.md" />
     <None Include="MessageLoop.md" />
     <None Include="RegisterClassEx.md" />
     <None Include="RelationshipBetweenMessageLoopAndWndProc.md" />

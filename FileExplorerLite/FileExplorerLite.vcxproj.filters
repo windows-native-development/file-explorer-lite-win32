@@ -25,7 +25,10 @@
     <Filter Include="Docs\Win32 skeleton">
       <UniqueIdentifier>{62aac16f-96d6-43e1-98fb-3ce9bd1bd79f}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Docs\Engineering Decisions">
+    <Filter Include="Windows">
+      <UniqueIdentifier>{588520cb-011f-4021-9a81-765c31b92e42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs\Design Decisions">
       <UniqueIdentifier>{b3e50026-6818-41ec-996c-42dc66e62602}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
@@ -39,6 +42,9 @@
     <ClInclude Include="Application.h">
       <Filter>Application</Filter>
     </ClInclude>
+    <ClInclude Include="MainWindow.h">
+      <Filter>Windows</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -46,6 +52,9 @@
     </ClCompile>
     <ClCompile Include="Application.cpp">
       <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow.cpp">
+      <Filter>Windows</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -77,10 +86,13 @@
       <Filter>Docs\Win32 skeleton</Filter>
     </None>
     <None Include="Application-Object-Creation-Decisions.md">
-      <Filter>Docs\Engineering Decisions</Filter>
+      <Filter>Docs\Design Decisions</Filter>
     </None>
     <None Include="Application-Class-Responsibility.md">
-      <Filter>Docs\Engineering Decisions</Filter>
+      <Filter>Docs\Design Decisions</Filter>
+    </None>
+    <None Include="Introducing-MainWindow.md">
+      <Filter>Docs\Design Decisions</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
