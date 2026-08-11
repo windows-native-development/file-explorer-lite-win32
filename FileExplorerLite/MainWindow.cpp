@@ -80,6 +80,7 @@ bool MainWindow::RegisterWindowClass()
 	wc.lpfnWndProc = WndProc;
 	wc.hInstance = m_hInstance;
 	wc.lpszClassName = L"MainWindowClass";
+	wc.hbrBackground = (HBRUSH)(COLOR_WINDOW + 1);
 
 	// Register the window class with the operating system
 	if (!RegisterClassEx(&wc))
