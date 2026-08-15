@@ -1,4 +1,5 @@
 #include "MainWindow.h"
+#include "Menu.h"
 #include <windows.h>
 
 MainWindow::MainWindow(HINSTANCE hInstance)
@@ -20,12 +21,12 @@ bool MainWindow::Create()
 	// Create the main application window
 	m_hWnd = CreateWindowEx(
 		0,                      // Extended window styles
-		L"MainWindowClass",     // Registered class name
+		L"FileExplorerLiteWindow",     // Registered class name
 		L"File Explorer Lite",     // Window title
 		WS_OVERLAPPEDWINDOW,    // Window style
 		CW_USEDEFAULT,          // X position
 		CW_USEDEFAULT,          // Y position
-		800,                    // Width
+		1200,                    // Width
 		600,                    // Height
 		nullptr,                // Parent window
 		nullptr,                // Menu
@@ -37,6 +38,9 @@ bool MainWindow::Create()
 	{
 		return false;
 	}
+
+	HMENU hMenu = m_menu.CreateMainMenu();
+	SetMenu(m_hWnd, hMenu);
 
 	return true;
 }
@@ -79,7 +83,7 @@ bool MainWindow::RegisterWindowClass()
 	wc.cbSize = sizeof(WNDCLASSEX);
 	wc.lpfnWndProc = WndProc;
 	wc.hInstance = m_hInstance;
-	wc.lpszClassName = L"MainWindowClass";
+	wc.lpszClassName = L"FileExplorerLiteWindow";
 	wc.hbrBackground = (HBRUSH)(COLOR_WINDOW + 1);
 
 	// Register the window class with the operating system

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <Windows.h>
+#include "Menu.h"
 
 class MainWindow
 {
@@ -23,4 +24,5 @@ private:
 private:
 	HINSTANCE m_hInstance;
 	HWND m_hWnd;
+	Menu m_menu;
 };

@@ -31,6 +31,15 @@
     <Filter Include="Docs\Design Decisions">
       <UniqueIdentifier>{b3e50026-6818-41ec-996c-42dc66e62602}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Menu">
+      <UniqueIdentifier>{33bbc18c-85ea-4b44-ae53-c58058401fbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs\CPP">
+      <UniqueIdentifier>{d66e380c-f6e0-4f52-b79b-9ba9a63e479b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs\Menu">
+      <UniqueIdentifier>{0b03cc1a-b448-490b-b0b8-f4e62a3b1cd5}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">
@@ -45,6 +54,9 @@
     <ClInclude Include="MainWindow.h">
       <Filter>Windows</Filter>
     </ClInclude>
+    <ClInclude Include="Menu.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -55,6 +67,9 @@
     </ClCompile>
     <ClCompile Include="MainWindow.cpp">
       <Filter>Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu.cpp">
+      <Filter>Menu</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -93,6 +108,21 @@
     </None>
     <None Include="Introducing-MainWindow.md">
       <Filter>Docs\Design Decisions</Filter>
+    </None>
+    <None Include="constexpr.md">
+      <Filter>Docs\CPP</Filter>
+    </None>
+    <None Include="Static.md">
+      <Filter>Docs\CPP</Filter>
+    </None>
+    <None Include="UINT.md">
+      <Filter>Docs\CPP</Filter>
+    </None>
+    <None Include="AppendMenu.md">
+      <Filter>Docs\Menu</Filter>
+    </None>
+    <None Include="C++ Header and Source File Pattern.md">
+      <Filter>Docs\CPP</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
